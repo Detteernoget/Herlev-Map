@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_9da8cb67ce550a6a7c97a3eb2577b121 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_9da8cb67ce550a6a7c97a3eb2577b121" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_9da8cb67ce550a6a7c97a3eb2577b121 = L.map(
+                "map_9da8cb67ce550a6a7c97a3eb2577b121",
+                {
+                    center: [55.692, 12.4673],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 15,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_79eb342c2871ca059c32ae13ed4d312d = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_79eb342c2871ca059c32ae13ed4d312d.addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+            var marker_8ba396d8fb62b9fa9bb0bede0d104521 = L.marker(
+                [55.692, 12.467],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_07bd3a5e1740aa00a2185dadaa0bc670 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8580d187ebdd17083f535971e5153ee = $(`<div id="html_b8580d187ebdd17083f535971e5153ee" style="width: 100.0%; height: 100.0%;">🇩🇰 Pippali</div>`)[0];
+                popup_07bd3a5e1740aa00a2185dadaa0bc670.setContent(html_b8580d187ebdd17083f535971e5153ee);
+            
+        
+
+        marker_8ba396d8fb62b9fa9bb0bede0d104521.bindPopup(popup_07bd3a5e1740aa00a2185dadaa0bc670)
+        ;
+
+        
+    
+    
+            marker_8ba396d8fb62b9fa9bb0bede0d104521.bindTooltip(
+                `<div>
+                     Pippali
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_751064cf28ec17d692492c55ef5ae53f = L.marker(
+                [55.6921, 12.4675],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_908b31fc54c2b75c65fae0691d1e6fee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_853c405e360606bfcd4bb820a5f44a99 = $(`<div id="html_853c405e360606bfcd4bb820a5f44a99" style="width: 100.0%; height: 100.0%;">🇩🇰 Bone’s Restaurant Herlev</div>`)[0];
+                popup_908b31fc54c2b75c65fae0691d1e6fee.setContent(html_853c405e360606bfcd4bb820a5f44a99);
+            
+        
+
+        marker_751064cf28ec17d692492c55ef5ae53f.bindPopup(popup_908b31fc54c2b75c65fae0691d1e6fee)
+        ;
+
+        
+    
+    
+            marker_751064cf28ec17d692492c55ef5ae53f.bindTooltip(
+                `<div>
+                     Bone’s Restaurant Herlev
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_0e235c220ae94715b4296b892322fee6 = L.marker(
+                [55.694, 12.468],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_21714ddc770d3876da54dfe50fbc7ca9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f7bfb51cb6b5b79a9252d4511f53767 = $(`<div id="html_1f7bfb51cb6b5b79a9252d4511f53767" style="width: 100.0%; height: 100.0%;">🇩🇰 Dalle Valle</div>`)[0];
+                popup_21714ddc770d3876da54dfe50fbc7ca9.setContent(html_1f7bfb51cb6b5b79a9252d4511f53767);
+            
+        
+
+        marker_0e235c220ae94715b4296b892322fee6.bindPopup(popup_21714ddc770d3876da54dfe50fbc7ca9)
+        ;
+
+        
+    
+    
+            marker_0e235c220ae94715b4296b892322fee6.bindTooltip(
+                `<div>
+                     Dalle Valle
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_fcb3aff8eae70b1f3f507dfde783587a = L.marker(
+                [55.6935, 12.465],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_0c23572098a16bc61c457a1eb58c6e29 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f0cd48c25e46aa01ca8bf2b0fdb570b5 = $(`<div id="html_f0cd48c25e46aa01ca8bf2b0fdb570b5" style="width: 100.0%; height: 100.0%;">🇩🇰 La Sosta Pizzeria</div>`)[0];
+                popup_0c23572098a16bc61c457a1eb58c6e29.setContent(html_f0cd48c25e46aa01ca8bf2b0fdb570b5);
+            
+        
+
+        marker_fcb3aff8eae70b1f3f507dfde783587a.bindPopup(popup_0c23572098a16bc61c457a1eb58c6e29)
+        ;
+
+        
+    
+    
+            marker_fcb3aff8eae70b1f3f507dfde783587a.bindTooltip(
+                `<div>
+                     La Sosta Pizzeria
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d7be13c1e770a7d91ea40d8734a15800 = L.marker(
+                [55.6922, 12.4672],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_a057e7b30a9163de9613e2e2314d24a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_96316829ffb77fe4cde413c1e2310b6f = $(`<div id="html_96316829ffb77fe4cde413c1e2310b6f" style="width: 100.0%; height: 100.0%;">🇩🇰 Sushi LP</div>`)[0];
+                popup_a057e7b30a9163de9613e2e2314d24a4.setContent(html_96316829ffb77fe4cde413c1e2310b6f);
+            
+        
+
+        marker_d7be13c1e770a7d91ea40d8734a15800.bindPopup(popup_a057e7b30a9163de9613e2e2314d24a4)
+        ;
+
+        
+    
+    
+            marker_d7be13c1e770a7d91ea40d8734a15800.bindTooltip(
+                `<div>
+                     Sushi LP
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_26b8de0026d00abd105a4e63a6593506 = L.marker(
+                [55.6923, 12.4673],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_d05de59cd9cd157808a595f46b0c8e3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44dc93c41a816e021d9642b91f8776fc = $(`<div id="html_44dc93c41a816e021d9642b91f8776fc" style="width: 100.0%; height: 100.0%;">🇩🇰 Café Risico</div>`)[0];
+                popup_d05de59cd9cd157808a595f46b0c8e3a.setContent(html_44dc93c41a816e021d9642b91f8776fc);
+            
+        
+
+        marker_26b8de0026d00abd105a4e63a6593506.bindPopup(popup_d05de59cd9cd157808a595f46b0c8e3a)
+        ;
+
+        
+    
+    
+            marker_26b8de0026d00abd105a4e63a6593506.bindTooltip(
+                `<div>
+                     Café Risico
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_df5859f5b8e2305f26c3bcc61ca13e0f = L.marker(
+                [55.6924, 12.4674],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_c40700036aedfacd973966b11bec64cd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_20691776dea1936c7d64a1da7b49192c = $(`<div id="html_20691776dea1936c7d64a1da7b49192c" style="width: 100.0%; height: 100.0%;">🇩🇰 Restaurant Kai Yuan</div>`)[0];
+                popup_c40700036aedfacd973966b11bec64cd.setContent(html_20691776dea1936c7d64a1da7b49192c);
+            
+        
+
+        marker_df5859f5b8e2305f26c3bcc61ca13e0f.bindPopup(popup_c40700036aedfacd973966b11bec64cd)
+        ;
+
+        
+    
+    
+            marker_df5859f5b8e2305f26c3bcc61ca13e0f.bindTooltip(
+                `<div>
+                     Restaurant Kai Yuan
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_d1a1729f08a76cd87e1cd45590800584 = L.marker(
+                [55.6925, 12.4675],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_bc94717d99c236dfc01f8a478ae67d17 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_889d433072f03f109b083c1924f245bb = $(`<div id="html_889d433072f03f109b083c1924f245bb" style="width: 100.0%; height: 100.0%;">🇩🇰 Café Bobby Bars</div>`)[0];
+                popup_bc94717d99c236dfc01f8a478ae67d17.setContent(html_889d433072f03f109b083c1924f245bb);
+            
+        
+
+        marker_d1a1729f08a76cd87e1cd45590800584.bindPopup(popup_bc94717d99c236dfc01f8a478ae67d17)
+        ;
+
+        
+    
+    
+            marker_d1a1729f08a76cd87e1cd45590800584.bindTooltip(
+                `<div>
+                     Café Bobby Bars
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_85a52c17cc241787a39b3609fbdd1066 = L.marker(
+                [55.6926, 12.4676],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_992200b0c06fa6b3d89917e401ad25bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7a92feb7f94144a7f656599f91c67dce = $(`<div id="html_7a92feb7f94144a7f656599f91c67dce" style="width: 100.0%; height: 100.0%;">🇩🇰 Pølsebaren</div>`)[0];
+                popup_992200b0c06fa6b3d89917e401ad25bc.setContent(html_7a92feb7f94144a7f656599f91c67dce);
+            
+        
+
+        marker_85a52c17cc241787a39b3609fbdd1066.bindPopup(popup_992200b0c06fa6b3d89917e401ad25bc)
+        ;
+
+        
+    
+    
+            marker_85a52c17cc241787a39b3609fbdd1066.bindTooltip(
+                `<div>
+                     Pølsebaren
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_b88fdf8eef5c4ed7f65ff99031d7a24a = L.marker(
+                [55.6927, 12.4677],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_3503ce7441f223c868eb7110edd25a36 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db661d85f037c9ba75e9bec03d15f116 = $(`<div id="html_db661d85f037c9ba75e9bec03d15f116" style="width: 100.0%; height: 100.0%;">🇩🇰 Herlev Kebab & Pizza</div>`)[0];
+                popup_3503ce7441f223c868eb7110edd25a36.setContent(html_db661d85f037c9ba75e9bec03d15f116);
+            
+        
+
+        marker_b88fdf8eef5c4ed7f65ff99031d7a24a.bindPopup(popup_3503ce7441f223c868eb7110edd25a36)
+        ;
+
+        
+    
+    
+            marker_b88fdf8eef5c4ed7f65ff99031d7a24a.bindTooltip(
+                `<div>
+                     Herlev Kebab & Pizza
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f9bb48b2cbefb8b39c43d0ab74a0448d = L.marker(
+                [55.6928, 12.4678],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_69916c403717ee489742df999590779e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fdf32eb4d14ec6eb6c52c01d7c3932e0 = $(`<div id="html_fdf32eb4d14ec6eb6c52c01d7c3932e0" style="width: 100.0%; height: 100.0%;">🇩🇰 Max Hamburger</div>`)[0];
+                popup_69916c403717ee489742df999590779e.setContent(html_fdf32eb4d14ec6eb6c52c01d7c3932e0);
+            
+        
+
+        marker_f9bb48b2cbefb8b39c43d0ab74a0448d.bindPopup(popup_69916c403717ee489742df999590779e)
+        ;
+
+        
+    
+    
+            marker_f9bb48b2cbefb8b39c43d0ab74a0448d.bindTooltip(
+                `<div>
+                     Max Hamburger
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_98637a5cfa9109469360e5e55d9c47ac = L.marker(
+                [55.6929, 12.4679],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_27e0b1beaf06e708cf965ac8b90505b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7bd2bdaa5613130398a3ddf7334b19ec = $(`<div id="html_7bd2bdaa5613130398a3ddf7334b19ec" style="width: 100.0%; height: 100.0%;">🇩🇰 Katsura Sushi</div>`)[0];
+                popup_27e0b1beaf06e708cf965ac8b90505b3.setContent(html_7bd2bdaa5613130398a3ddf7334b19ec);
+            
+        
+
+        marker_98637a5cfa9109469360e5e55d9c47ac.bindPopup(popup_27e0b1beaf06e708cf965ac8b90505b3)
+        ;
+
+        
+    
+    
+            marker_98637a5cfa9109469360e5e55d9c47ac.bindTooltip(
+                `<div>
+                     Katsura Sushi
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_ca0e6c19ee364d32e090c117a3c5586b = L.marker(
+                [55.693, 12.468],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_5daa7ed3c47c4c7630b2df05d06939bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5997d53af198874b8b0434764ba9fa5 = $(`<div id="html_b5997d53af198874b8b0434764ba9fa5" style="width: 100.0%; height: 100.0%;">🇩🇰 Farfar’s Grill & Pizza House</div>`)[0];
+                popup_5daa7ed3c47c4c7630b2df05d06939bd.setContent(html_b5997d53af198874b8b0434764ba9fa5);
+            
+        
+
+        marker_ca0e6c19ee364d32e090c117a3c5586b.bindPopup(popup_5daa7ed3c47c4c7630b2df05d06939bd)
+        ;
+
+        
+    
+    
+            marker_ca0e6c19ee364d32e090c117a3c5586b.bindTooltip(
+                `<div>
+                     Farfar’s Grill & Pizza House
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_7c214dcf5caace7c55109cbb021ff0af = L.marker(
+                [55.6931, 12.4681],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_e7fecd49754e594e66ef145a14b681a8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82f84ed76115d9175e86d9f53cd80b8e = $(`<div id="html_82f84ed76115d9175e86d9f53cd80b8e" style="width: 100.0%; height: 100.0%;">🇩🇰 Torino Pizza & Grill</div>`)[0];
+                popup_e7fecd49754e594e66ef145a14b681a8.setContent(html_82f84ed76115d9175e86d9f53cd80b8e);
+            
+        
+
+        marker_7c214dcf5caace7c55109cbb021ff0af.bindPopup(popup_e7fecd49754e594e66ef145a14b681a8)
+        ;
+
+        
+    
+    
+            marker_7c214dcf5caace7c55109cbb021ff0af.bindTooltip(
+                `<div>
+                     Torino Pizza & Grill
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a17152edd0a9b844c678779fc288178d = L.marker(
+                [55.6932, 12.4682],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_176e36f5005e297d30140181a753a50d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f6247ecee4a5d06ca3874ecaf6cd06d3 = $(`<div id="html_f6247ecee4a5d06ca3874ecaf6cd06d3" style="width: 100.0%; height: 100.0%;">🇩🇰 La Mira Restaurant</div>`)[0];
+                popup_176e36f5005e297d30140181a753a50d.setContent(html_f6247ecee4a5d06ca3874ecaf6cd06d3);
+            
+        
+
+        marker_a17152edd0a9b844c678779fc288178d.bindPopup(popup_176e36f5005e297d30140181a753a50d)
+        ;
+
+        
+    
+    
+            marker_a17152edd0a9b844c678779fc288178d.bindTooltip(
+                `<div>
+                     La Mira Restaurant
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_00a617debed57233104ac2b5fd20feda = L.marker(
+                [55.6933, 12.4683],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_646372157c8a2154eb98782061172258 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd93caa8d3b0b306fa9ea0d4da87adb6 = $(`<div id="html_cd93caa8d3b0b306fa9ea0d4da87adb6" style="width: 100.0%; height: 100.0%;">🇩🇰 French Chicken</div>`)[0];
+                popup_646372157c8a2154eb98782061172258.setContent(html_cd93caa8d3b0b306fa9ea0d4da87adb6);
+            
+        
+
+        marker_00a617debed57233104ac2b5fd20feda.bindPopup(popup_646372157c8a2154eb98782061172258)
+        ;
+
+        
+    
+    
+            marker_00a617debed57233104ac2b5fd20feda.bindTooltip(
+                `<div>
+                     French Chicken
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f9db665362ab2b8fffcab33a0f9c54fb = L.marker(
+                [55.6934, 12.4684],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_83f3f632a87f764e4cff4892c236d87c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6804406216ad8b37906b41dac1057c1e = $(`<div id="html_6804406216ad8b37906b41dac1057c1e" style="width: 100.0%; height: 100.0%;">🇩🇰 Jane’s Smørrebrød</div>`)[0];
+                popup_83f3f632a87f764e4cff4892c236d87c.setContent(html_6804406216ad8b37906b41dac1057c1e);
+            
+        
+
+        marker_f9db665362ab2b8fffcab33a0f9c54fb.bindPopup(popup_83f3f632a87f764e4cff4892c236d87c)
+        ;
+
+        
+    
+    
+            marker_f9db665362ab2b8fffcab33a0f9c54fb.bindTooltip(
+                `<div>
+                     Jane’s Smørrebrød
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_176f670633f982bf3c75c7b27cbe4aea = L.marker(
+                [55.6935, 12.4685],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_24c32b3b82db684f02cfed54c3bbe915 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9f92582a0dcfde2f9cdbaeadf823048 = $(`<div id="html_a9f92582a0dcfde2f9cdbaeadf823048" style="width: 100.0%; height: 100.0%;">🇩🇰 Chicago Roasthouse</div>`)[0];
+                popup_24c32b3b82db684f02cfed54c3bbe915.setContent(html_a9f92582a0dcfde2f9cdbaeadf823048);
+            
+        
+
+        marker_176f670633f982bf3c75c7b27cbe4aea.bindPopup(popup_24c32b3b82db684f02cfed54c3bbe915)
+        ;
+
+        
+    
+    
+            marker_176f670633f982bf3c75c7b27cbe4aea.bindTooltip(
+                `<div>
+                     Chicago Roasthouse
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_a5a16abec33626cf14a4c81a7c815999 = L.marker(
+                [55.6936, 12.4686],
+                {
+}
+            ).addTo(map_9da8cb67ce550a6a7c97a3eb2577b121);
+        
+    
+        var popup_5f9bf997537cf200346acacb0c3e0ad5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_972dd19d085dafb3b22b96cb3e40c7c0 = $(`<div id="html_972dd19d085dafb3b22b96cb3e40c7c0" style="width: 100.0%; height: 100.0%;">🇩🇰 Crispy Sandwich</div>`)[0];
+                popup_5f9bf997537cf200346acacb0c3e0ad5.setContent(html_972dd19d085dafb3b22b96cb3e40c7c0);
+            
+        
+
+        marker_a5a16abec33626cf14a4c81a7c815999.bindPopup(popup_5f9bf997537cf200346acacb0c3e0ad5)
+        ;
+
+        
+    
+    
+            marker_a5a16abec33626cf14a4c81a7c815999.bindTooltip(
+                `<div>
+                     Crispy Sandwich
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
